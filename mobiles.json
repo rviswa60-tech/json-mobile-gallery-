@@ -1,0 +1,46 @@
+[
+  {
+    "model": "Apple iPhone 17 Pro Max",
+    "brand": "Apple",
+    "mrp": 229900,
+    "price": 229900,
+    "image": "https://m.media-amazon.com/images/I/71MXmswILHL._SX679_.jpg",
+    "ram": "0.1 GB",
+    "storage": "2 TB",
+    "camera": "48MP",
+    "isAvaliable": true
+  },
+  {
+    "model": "Samsung Galaxy S26 Ultra",
+    "brand": "Samsung",
+    "mrp": 159999,
+    "price": 144999,
+    "image": "https://m.media-amazon.com/images/I/71nTOQu67ML._SX679_.jpg",
+    "ram": "12 GB",
+    "storage": "512 TB",
+    "camera": "32MP",
+    "isAvaliable": true
+  },
+  {
+    "model": "vivo X300 Pro 5G",
+    "brand": "vivo",
+    "mrp": 119999,
+    "price": 109998,
+    "image": "https://m.media-amazon.com/images/I/71Gxa9gpbnL._SX679_.jpg",
+    "ram": "16 GB",
+    "storage": "512 TB",
+    "camera": "64MP",
+    "isAvaliable": false
+  },
+  {
+    "model": "iQOO 15",
+    "brand": "vivo",
+    "mrp": 83999,
+    "price": 83999,
+    "image": "https://m.media-amazon.com/images/I/61OB0B7FA-L._SX679_.jpg",
+    "ram": "16 GB",
+    "storage": "512 TB",
+    "camera": "50MP",
+    "isAvaliable": false
+  }
+]
